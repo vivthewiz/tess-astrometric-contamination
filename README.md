@@ -39,8 +39,9 @@ For the scientific constraints and interpretation, see [Methodology](docs/METHOD
 - [Scientific interpretation of the exploratory study](docs/EXPLORATORY_GEOMETRY_SCIENTIFIC_INTERPRETATION.md)
 - [Computational workflow and methodology](docs/METHODOLOGY.md)
 - [Results, interpretation, limitations](docs/RESULTS_AND_LIMITATIONS.md)
+**Repository status:** This repository contains the original 18-module Python package used for the photometric contamination modeling component of the research, along with selected methodology, scientific results, and validation documentation. The full population-processing pipeline, external astronomical datasets, and complete test suite are not included in this curated release. The original scientific source files have been preserved without modifications.
 
-> **Repository assembly status:** This is a publication-ready *documentation starter*, not yet the complete software release. The original Python `.py`/`.ipynb` files and any shareable validation records must be copied in from the author's existing VS Code project **without changing the frozen scientific implementation**. Do not describe this repo as independently executable or fully reproducible until the original source code, dependencies, inputs, and run instructions have been checked and added.
+**Source code:** [View the Python modules](photometric_contamination/).
 
 ## Source code and reproducibility
 
