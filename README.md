@@ -45,8 +45,7 @@ For the scientific constraints and interpretation, see [Methodology](docs/METHOD
 **Source code:** [View the Python modules](photometric_contamination/).
 
 ## Source code and reproducibility
-
-The primary software was developed in Python, including use of Astropy, Astroquery, NumPy, pandas, SciPy, and Matplotlib. The original program's module names, dependencies, entry points, and input requirements should be documented from the actual files—not reconstructed from the research paper. See [Source-file selection](src/README.md) for the next step and [Repository upload checklist](UPLOAD_CHECKLIST.md).
+The computational modeling software was developed in Python using Astropy, Astroquery, NumPy, pandas, and SciPy. The original 18 Python modules are available in the [photometric_contamination](photometric_contamination/) directory. This curated release includes the core modeling components and selected scientific documentation; the full population-processing pipeline, external datasets, and complete test suite are not included.
 
 ## Authorship and acknowledgments
 
