@@ -34,11 +34,24 @@ For the scientific constraints and interpretation, see [Methodology](docs/METHOD
 
 ## Research artifacts in this portfolio
 
-- [Five-pair geometric comparison figure](figures/system_descriptor_comparison.pdf) — original figure from the frozen exploratory extension
-- [Exploratory case-series results](docs/EXPLORATORY_GEOMETRY_CASE_SERIES_RESULTS.md) — prespecified per-pair measurements
-- [Scientific interpretation of the exploratory study](docs/EXPLORATORY_GEOMETRY_SCIENTIFIC_INTERPRETATION.md)
-- [Computational workflow and methodology](docs/METHODOLOGY.md)
-- [Results, interpretation, limitations](docs/RESULTS_AND_LIMITATIONS.md)
+### Source Code and Testing
+- [Original Python modeling modules](photometric_contamination/) — 18 modules implementing astrometry, PRF modeling, aperture integration, contamination calculations, and deterministic uncertainty bounds.
+- [Scientific validation tests](tests/) — 9 selected original test scripts covering numerical calculations, placement conventions, and Version 2.1 safeguards.
+- [Validation documentation](validation/README.md) — computational consistency checks and deterministic replay results.
+
+### Primary Research Figures
+- [Astrometric Displacement vs. Contamination Change](figures/figure_01_astrometric_displacement_vs_abs_delta_f.png)
+- [Scene-Incompleteness Bound Widths](figures/figure_02_scene_incompleteness_width_distribution.png)
+- [Conditional Radius-Correction Factors](figures/figure_03_radius_correction_distribution.png)
+
+### Exploratory Research
+- [Five-Pair Geometry Comparison](figures/system_descriptor_comparison.png)
+- [Exploratory Case-Series Results](docs/EXPLORATORY_GEOMETRY_CASE_SERIES_RESULTS.md)
+- [Scientific Interpretation](docs/EXPLORATORY_GEOMETRY_SCIENTIFIC_INTERPRETATION.md)
+
+### Methodology and Interpretation
+- [Computational Methodology](docs/METHODOLOGY.md)
+- [Results and Limitations](docs/RESULTS_AND_LIMITATIONS.md)
   
 **Repository status:** This repository contains the original 18-module Python package used for the photometric contamination modeling component of the research, along with selected methodology, scientific results, and validation documentation. The full population-processing pipeline, external astronomical datasets, and complete test suite are not included in this curated release. The original scientific source files have been preserved without modifications.
 
